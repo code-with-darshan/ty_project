@@ -1,4 +1,4 @@
-# Indian Legal RAG Assistant
+# Indian Legal RAG based Knowledge Assistant
 
 A fully local, hallucination-aware Retrieval-Augmented Generation (RAG) system for Indian law.
 Query across 40+ Indian statutes — criminal, civil, family, labour, corporate, IP, consumer,
